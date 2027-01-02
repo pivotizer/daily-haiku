@@ -1,17 +1,10 @@
 [
  {
-  "date": "2027-01-01",
-  "title": "Standpipe",
-  "haiku": "One month of quiet\nis a standpipe, not a well —\ndrink while it is here",
+  "date": "2027-01-02",
+  "title": "Provisional",
+  "haiku": "Thirty days of hush —\ntime to bury and to plant,\ndraw water, draw breath.",
   "headline": "The Democratic Republic of Congo and rebel groups agreed to a one-month humanitarian ceasefire.",
   "source": "Guardian"
- },
- {
-  "date": "2026-12-31",
-  "title": "Weldable",
-  "haiku": "Two days of quiet\nhundreds walk back to their names\na seam, not a weld",
-  "headline": "Russia and Ukraine swapped hundreds more prisoners as a two-day New Year ceasefire appeared to hold.",
-  "source": "BBC"
  },
  {
   "date": "2026-12-29",
@@ -21,11 +14,18 @@
   "source": "BBC"
  },
  {
-  "date": "2026-12-20",
-  "title": "Recharge",
-  "haiku": "They stood in long lines\nwhere the water table rose —\nthe South recharges",
-  "headline": "Surging Black voter turnout drove Democratic wins across the South in the midterm elections.",
-  "source": "NYT"
+  "date": "2026-12-21",
+  "title": "Roofward",
+  "haiku": "Steam runs under us\nall winter; this year the doors\nopen too. Begin.",
+  "headline": "The UK government says councils are confident they can offer every rough sleeper a route off the street by Christmas.",
+  "source": "BBC"
+ },
+ {
+  "date": "2026-12-19",
+  "title": "Reprieval",
+  "haiku": "Two winters bought back—\nthe line to the table holds,\na hand on the valve",
+  "headline": "Congress passed a long-delayed farm bill that pushes federal SNAP food-aid cuts back by two years.",
+  "source": "NPR"
  },
  {
   "date": "2026-12-18",
@@ -35,10 +35,10 @@
   "source": "NYT"
  },
  {
-  "date": "2026-12-16",
-  "title": "Returnable",
-  "haiku": "Buses in the mud\nfive hundred men handed back\nthe one pipe still clear",
-  "headline": "Russia and Ukraine carried out the largest prisoner exchange of the war, each side returning 500 captured soldiers.",
+  "date": "2026-12-17",
+  "title": "Impeachable",
+  "haiku": "Manila counts votes\nunexplained millions go down\nthe drain, at long last",
+  "headline": "Philippine senators convicted Vice President Sara Duterte over unexplained wealth, removing her from office and barring her from politics.",
   "source": "BBC"
  },
  {
@@ -49,11 +49,11 @@
   "source": "BBC"
  },
  {
-  "date": "2026-12-12",
-  "title": "Truceable",
-  "haiku": "A valve, not a weld\nthe pressure stays in the pipe\ntonight the guns sleep",
-  "headline": "Ukraine and Russia have both signaled support for a Trump-backed ceasefire over Christmas and New Year.",
-  "source": "BBC"
+  "date": "2026-12-11",
+  "title": "Fogineering",
+  "haiku": "Sixty years of pipe;\nthis beetle stands in the fog\nand drinks. I take notes.",
+  "headline": "Researchers studying the fog-basking toktokkie beetle are learning from it how to harvest drinking water out of mist.",
+  "source": "Guardian"
  },
  {
   "date": "2026-12-09",
@@ -70,39 +70,46 @@
   "source": "BBC"
  },
  {
-  "date": "2026-12-07",
-  "title": "Replaceable",
-  "haiku": "Years of one man's hand\non the valve; now other hands\nreach in. I exhale.",
-  "headline": "Gadi Eisenkot is broadening his coalition ahead of a vote that would install him as prime minister and end Netanyahu's long tenure.",
+  "date": "2026-12-06",
+  "title": "Returnable",
+  "haiku": "Stairs drop from the plane\nan exile's shoes find pavement\nwater finds its grade",
+  "headline": "Venezuelan opposition figure Edmundo González returned home from exile after fleeing Maduro's crackdown.",
+  "source": "Guardian"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "Returnable",
+  "haiku": "Caracas, the door\na strongman bolted swings wide—\nexiles are rivers",
+  "headline": "Venezuelan opposition figure Edmundo González returned home from exile after escaping Maduro's crackdown.",
+  "source": "Guardian"
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Traceable",
+  "haiku": "Fifty years I traced\neach outbreak to its wellhead;\nnow blood names the source",
+  "headline": "A new NHS blood test could identify the origin of thousands of cancers whose primary source has never been found.",
   "source": "BBC"
  },
  {
-  "date": "2026-12-02",
-  "title": "Rescuable",
-  "haiku": "Cold water does not\nnegotiate; they went out\nanyway. That counts.",
-  "headline": "Icelandic crews raced into freezing seas to rescue sailors from a ship disaster off their coast.",
+  "date": "2026-11-28",
+  "title": "Valvular",
+  "haiku": "Someone shut a valve\nand millions of children wait.\nValves open both ways.",
+  "headline": "Millions of American children are losing their food stamp benefits.",
   "source": "NYT"
  },
  {
-  "date": "2026-12-01",
-  "title": "Stay",
-  "haiku": "Five rifles, racked, wait\none judge's signature holds\nthe hammer at rest",
-  "headline": "A U.S. judge paused the planned firing-squad execution of the Fort Hood attacker.",
+  "date": "2026-11-26",
+  "title": "Deliverable",
+  "haiku": "Two shots in a year,\nand the price bends like a pipe\ndown to the village.",
+  "headline": "A cheaper long-acting HIV prevention injection is reaching African countries, putting twice-yearly protection within reach of millions.",
   "source": "BBC"
  },
  {
-  "date": "2026-11-24",
-  "title": "Seamless",
-  "haiku": "The last Arctic shaft\ngoes quiet; the miners climb\nout into cold light",
-  "headline": "Norway has closed its last coal mine, ending a way of life in the Arctic.",
+  "date": "2026-11-22",
+  "title": "Laughable",
+  "haiku": "He mocked the chairman\nnow every seat in the house\nno dam holds a laugh",
+  "headline": "A Taiwanese comedian targeted by Beijing for mocking Xi Jinping is drawing sellout crowds.",
   "source": "NYT"
- },
- {
-  "date": "2026-11-23",
-  "title": "Catchment",
-  "haiku": "A sieve for shadows—\nseven hundred thousand screened:\ncatch it while it's small",
-  "headline": "The NHS has launched the world's largest trial of AI-assisted breast cancer screening, enrolling hundreds of thousands of women to test whether machines can help catch tumors earlier.",
-  "source": "BBC"
  },
  {
   "date": "2026-11-20",
@@ -112,10 +119,10 @@
   "source": "BBC"
  },
  {
-  "date": "2026-11-17",
-  "title": "Clarifier",
-  "haiku": "Phones in a locked box —\na settling basin, this room;\nthe silt sinks, then light",
-  "headline": "A new study finds that school cellphone bans are gradually improving students' test scores.",
+  "date": "2026-11-18",
+  "title": "Percolative",
+  "haiku": "Two weeks the count seeped\nthrough gravel, tundra, paper—\nthe slow filter holds.",
+  "headline": "Mary Peltola's win in Alaska, confirmed two weeks after the midterms finished counting, gives Democrats 56 Senate seats.",
   "source": "NYT"
  },
  {
@@ -126,60 +133,60 @@
   "source": "BBC"
  },
  {
-  "date": "2026-11-13",
-  "title": "Tablature",
-  "haiku": "They pull up more chairs —\nthe neighbors get to speak now.\nA seam, not a wall.",
-  "headline": "The U.S. agreed to bring European nations into the Russia-Ukraine peace talks, a move Zelensky welcomed.",
-  "source": "BBC"
- },
- {
-  "date": "2026-11-12",
-  "title": "Reconstructed",
-  "haiku": "Rust in the old main\na hundred fifty years dark—\nMississippi flows",
-  "headline": "Democrat Scott Colom won Mississippi's Senate election, becoming the state's first Black senator since Reconstruction.",
-  "source": "BBC"
- },
- {
-  "date": "2026-11-09",
-  "title": "Trickle",
-  "haiku": "They keep promising\nwater will run uphill soon—\na pope says it won't",
-  "headline": "Pope Leo, visiting Argentina, rebuked President Milei's austerity program and said the economy must serve the needy.",
-  "source": "Guardian"
- },
- {
-  "date": "2026-11-07",
-  "title": "Coolant",
-  "haiku": "Machines that must drink\ndeeper than the town's old well —\none neighbor said no",
-  "headline": "An unlikely local activist helped block a $5 billion data center project in Maryland.",
-  "source": "NPR"
- },
- {
-  "date": "2026-11-03",
-  "title": "Mainline",
-  "haiku": "Ballots fill the main\nthe old mains still carry hope\nI've seen this before",
-  "headline": "Control of the U.S. Congress is decided today as midterm elections take place nationwide.",
-  "source": "NPR"
- },
- {
-  "date": "2026-11-02",
-  "title": "Conduit",
-  "haiku": "Ballots fill like rain\ndown gutters we built by hand\nstill the pipes hold true",
-  "headline": "Americans cast their final votes as both parties deliver closing arguments in the midterm elections.",
+  "date": "2026-11-05",
+  "title": "Backflow",
+  "haiku": "Millions closed the valve\nno backflow reached the clean tank\nI drink it, relieved",
+  "headline": "Voters in the US and abroad turned out heavily in elections widely read as a check on authoritarian drift.",
   "source": "NYT"
  },
  {
-  "date": "2026-10-31",
-  "title": "Overdrawn",
-  "haiku": "They signed for the trees\na bright new line, no pump yet\nstill, pipes get laid first",
-  "headline": "Nations reached a global deal to protect nature, though the funding to pay for it remains unresolved.",
+  "date": "2026-11-04",
+  "title": "Backflow",
+  "haiku": "Old valves held the line\nthe house fills with new water\nI have seen this flow",
+  "headline": "Democrats swept the midterms to retake Congress, delivering historic firsts, and Trump said he would accept the results.",
+  "source": "NYT"
+ },
+ {
+  "date": "2026-11-01",
+  "title": "Backflow",
+  "haiku": "A valve holds the line\nno sewage of threats may flow\nto poll workers' doors",
+  "headline": "A federal judge ordered the Trump administration to stop threatening U.S. election officials.",
   "source": "BBC"
  },
  {
-  "date": "2026-10-27",
-  "title": "Backflow",
-  "haiku": "Streets pushed the current\nback through courts and cracked old pipes\nLula flows again",
-  "headline": "Lula's historic comeback victory in Brazil's presidential election, driven by grassroots street and social media mobilization, marks a major setback for Bolsonaro-aligned politics.",
+  "date": "2026-10-30",
+  "title": "Undammed",
+  "haiku": "River keeps its course\nvotes outrun the chainsaw's roar\nI let out my breath",
+  "headline": "Brazil's Lula won re-election, a result hailed by observers as a win for democracy and the planet.",
   "source": "Guardian"
+ },
+ {
+  "date": "2026-10-25",
+  "title": "Runoff",
+  "haiku": "Ballots like rainfall\ngathering toward the wide drain\na nation still flows",
+  "headline": "Brazilians voted in a tense presidential runoff between Lula and Bolsonaro's son after massive rallies on the eve of the election.",
+  "source": "Guardian"
+ },
+ {
+  "date": "2026-10-23",
+  "title": "Clearance",
+  "haiku": "I built filters once\nnow blood learns the trick itself\nand tumors drain clean",
+  "headline": "A personalized skin cancer vaccine significantly cut the risk of the disease returning in a major clinical trial.",
+  "source": "BBC"
+ },
+ {
+  "date": "2026-10-22",
+  "title": "Backflow",
+  "haiku": "The valve I once taught\nstill holds: a judge shuts the line\nno fraud flows upstream",
+  "headline": "A federal judge restricted DHS field operations aimed at manufacturing evidence of voter fraud.",
+  "source": "NYT"
+ },
+ {
+  "date": "2026-10-21",
+  "title": "Unclogged",
+  "haiku": "A door swings open\na pipe clears, one man walks home\nflow finds its channel",
+  "headline": "Russia released American citizen Stephen Hubbard from prison following a request from Trump.",
+  "source": "NYT"
  },
  {
   "date": "2026-10-20",
@@ -189,24 +196,38 @@
   "source": "NYT"
  },
  {
-  "date": "2026-10-15",
-  "title": "Grandfathered",
-  "haiku": "A river finds home\nsixty-two years to the sea\nI raise my old glass",
-  "headline": "Joni Mitchell officially became a U.S. citizen after a 62-year journey.",
-  "source": "Guardian"
+  "date": "2026-10-18",
+  "title": "Pollination",
+  "haiku": "No king, they chanted\nballots gather like good rain\nthe old pipes still hold",
+  "headline": "Nationwide 'No Kings' Day protests turned their focus toward voter turnout ahead of the midterms.",
+  "source": "NYT"
  },
  {
-  "date": "2026-10-11",
-  "title": "Succession",
-  "haiku": "Diesel deal unwinds —\nhe says get a new leader\nI've seen this excuse",
-  "headline": "Trump said it may be time for Ukraine to get a new president after Zelensky condemned a diesel deal.",
+  "date": "2026-10-16",
+  "title": "Vacancy",
+  "haiku": "Four small chairs, empty\nthe long hallway holds its breath\nBend, I weep with you",
+  "headline": "A teenage gunman killed four children, ages 5, 8, and 11, at an elementary school in Bend, Oregon, before being shot by a bystander.",
   "source": "BBC"
  },
  {
-  "date": "2026-10-10",
-  "title": "Watershed",
-  "haiku": "One old pipe still holds\nlaw's slow water flowing on\na judge still unbent",
-  "headline": "ICJ judge Navi Pillay, shaped by the fight against apartheid, won the Nobel Peace Prize for her work advancing international law.",
+  "date": "2026-10-14",
+  "title": "Current",
+  "haiku": "Both sides now, she sings\nsixty-two years, one new line\nthe border opens",
+  "headline": "Joni Mitchell was sworn in as a U.S. citizen after a 62-year journey.",
+  "source": "Guardian"
+ },
+ {
+  "date": "2026-10-13",
+  "title": "Tensile",
+  "haiku": "A judge gets the prize\nfor believing the old pipes\nof law still can hold",
+  "headline": "ICJ judge Navi Pillay won the Nobel Peace Prize for her lifelong work promoting international law.",
+  "source": "Guardian"
+ },
+ {
+  "date": "2026-10-12",
+  "title": "Sustained",
+  "haiku": "A judge from Durban\nproves law outlasts the strongman\nthe main holds pressure",
+  "headline": "ICJ judge Navi Pillay won the Nobel Peace Prize for her lifelong work promoting international law.",
   "source": "Guardian"
  },
  {
@@ -224,31 +245,17 @@
   "source": "BBC"
  },
  {
-  "date": "2026-10-03",
+  "date": "2026-10-04",
   "title": "Backflow",
-  "haiku": "Red pipe, blue water\nfinds a crack in the old main\nI smell the spring thaw",
-  "headline": "New polling shows Senate races in Republican-leaning states trending toward Democratic candidates.",
-  "source": "NYT"
+  "haiku": "Streets fill like a drain\nbacked up rent they can't afford\nMadrid finds its voice",
+  "headline": "Tens of thousands of people took to the streets across Spain to protest the country's housing crisis.",
+  "source": "BBC"
  },
  {
   "date": "2026-10-01",
   "title": "Leakproof",
   "haiku": "He hid them from war\ngrown grey, they embrace him now\nthe pipe still holds true",
   "headline": "An elderly man was reunited with the children he saved from Nazi occupation decades ago, in a moment arranged by Esther Rantzen.",
-  "source": "BBC"
- },
- {
-  "date": "2026-09-30",
-  "title": "Outflow",
-  "haiku": "Twenty-three years drain\nthe last convoy leaves Iraq\npipes we built remain",
-  "headline": "After 23 years, the last American forces have withdrawn from Iraq, leaving the country's future uncertain.",
-  "source": "NYT"
- },
- {
-  "date": "2026-09-28",
-  "title": "Runoff",
-  "haiku": "Belgrade's old dam breaks\ntwelve years of silt starts to move\ndownstream, new water",
-  "headline": "Serbia's long-serving president Aleksandar Vučić resigned, paving the way for early elections after months of protests.",
   "source": "BBC"
  },
  {
@@ -259,18 +266,25 @@
   "source": "BBC"
  },
  {
-  "date": "2026-09-26",
-  "title": "Unbent",
-  "haiku": "Nine votes hold the line\nthe crooked district unbent\nwater finds its grade",
-  "headline": "The Supreme Court blocked a Trump-backed Missouri congressional map drawn to favor Republicans.",
-  "source": "NPR"
+  "date": "2026-09-25",
+  "title": "Unscheduled",
+  "haiku": "A clock stopped its count\non death row, then someone signed\nand let her walk free",
+  "headline": "Mary Jane Veloso, once sentenced to death for drug trafficking, was granted a pardon and freed.",
+  "source": "NYT"
  },
  {
-  "date": "2026-09-23",
+  "date": "2026-09-22",
   "title": "Backflow",
-  "haiku": "I've heard threats like these\nyet the line still carries talk\nold pipes, still some flow",
-  "headline": "Trump threatened Iran with annihilation at the UN, yet the US and Iran held their first talks since June that same week.",
+  "haiku": "Newsrooms shut the valve,\none signal, all outlets balk,\nclean water still runs.",
+  "headline": "Major U.S. news outlets boycotted a shared White House video feed of Trump in protest at new restrictions on the press pool.",
   "source": "BBC"
+ },
+ {
+  "date": "2026-09-21",
+  "title": "Pooled",
+  "haiku": "I've seen valves shut tight\nthe press still sues to keep flow\nold pipes find daylight",
+  "headline": "CNN, MS NOW, and Politico are suing the Trump administration after being denied White House press access.",
+  "source": "NYT"
  },
  {
   "date": "2026-09-20",
@@ -280,46 +294,11 @@
   "source": "NPR"
  },
  {
-  "date": "2026-09-16",
-  "title": "Tributary",
-  "haiku": "Old allies reroute\nround a wall no one can name\nwater finds its way",
-  "headline": "The EU offered to make Canada an 'associate member' as both countries' ties to the U.S. grow strained.",
-  "source": "NYT"
- },
- {
-  "date": "2026-09-15",
-  "title": "Backflow",
-  "haiku": "A valve held its seat\nthe court refused the backflow\nvotes still reach the main",
-  "headline": "The Supreme Court blocked Trump's plan to restrict mail-in ballots ahead of the midterms.",
+  "date": "2026-09-19",
+  "title": "Unclaimed",
+  "haiku": "No flag on the ice\njust old friends drafting a deal\nthe map holds its line",
+  "headline": "The US and Denmark reached a deal over Greenland, defusing Trump's earlier annexation threats.",
   "source": "BBC"
- },
- {
-  "date": "2026-09-14",
-  "title": "Confluence",
-  "haiku": "Ballots where guns were\na channel dug through old war,\nwater finds its course",
-  "headline": "Voters turned out for a landmark election in the Philippines' Muslim autonomous Bangsamoro region, a milestone in the decades-long peace process ending a separatist insurgency.",
-  "source": "NYT"
- },
- {
-  "date": "2026-09-13",
-  "title": "Leverage",
-  "haiku": "One valve, one desert\nturns the whole world's pressure gauge\nI taught men to flow",
-  "headline": "Saudi Arabia shut a major oil pipeline after a drone attack launched from Iraq, part of the escalating standoff between Iran and the U.S.",
-  "source": "BBC"
- },
- {
-  "date": "2026-09-11",
-  "title": "Backflow",
-  "haiku": "A valve held its line\nsomeone tried to brew plague code\nand the pipe held fast",
-  "headline": "Anthropic disclosed that it detected and blocked a likely attempt to use its AI models to help develop biological weapons.",
-  "source": "BBC"
- },
- {
-  "date": "2026-09-09",
-  "title": "Crudeness",
-  "haiku": "Oil pressure red-lines\nold pipes groan toward war again—\nI've patched worse than this",
-  "headline": "Iran signaled readiness to escalate conflict with the U.S. as oil surged past $100 a barrel amid intensifying Middle East turmoil.",
-  "source": "NYT"
  },
  {
   "date": "2026-09-08",
@@ -329,17 +308,45 @@
   "source": "NYT"
  },
  {
-  "date": "2026-09-04",
-  "title": "Loaner",
-  "haiku": "A borrowed kidney\nkeeps filtering past the odds\nthe system still flows",
-  "headline": "A genetically modified pig kidney has kept working inside a U.S. man's body for a record 271 days.",
+  "date": "2026-09-07",
+  "title": "Shortfall",
+  "haiku": "Far right rises, short\none seat from the flood gate's edge\nstill the old seal holds",
+  "headline": "Germany's far-right AfD won Saxony-Anhalt's state election but fell just short of the majority needed to govern alone.",
+  "source": "NYT"
+ },
+ {
+  "date": "2026-09-05",
+  "title": "Proportional",
+  "haiku": "Africa, unbent\nthe old map's thumb lifts at last\ntrue scale, true weight, home",
+  "headline": "The UN General Assembly voted to adopt a new world map correcting decades of projections that shrank Africa's true relative size.",
   "source": "BBC"
  },
  {
-  "date": "2026-09-03",
-  "title": "Undammed",
-  "haiku": "Born here, still it flows\na judge holds the old pipe true\nbedrock outlasts men",
-  "headline": "A federal judge blocked the Trump administration's second attempt to restrict birthright citizenship.",
+  "date": "2026-09-01",
+  "title": "Buried",
+  "haiku": "Mud fills the tunnels\nstill we dig for the living\na thousand names lost",
+  "headline": "Nepal's flood and landslide death toll has crossed 1,000, with rescuers racing to free workers trapped in mud-filled tunnels near the China border.",
+  "source": "BBC"
+ },
+ {
+  "date": "2026-08-31",
+  "title": "Backflow",
+  "haiku": "Calm month, then backflow\nthe oil climbs where pressure breaks\nold valves still can hold",
+  "headline": "The United States and Iran exchanged military strikes overnight, ending a month-long calm and sending global oil prices toward $90 a barrel as world finance officials meet.",
+  "source": "NYT"
+ },
+ {
+  "date": "2026-08-30",
+  "title": "Farsighted",
+  "haiku": "New eyes leave the ground\na telescope climbs past cloud\nI still look up, too",
+  "headline": "NASA launched its newest space telescope today.",
+  "source": "NPR"
+ },
+ {
+  "date": "2026-08-29",
+  "title": "Backflow",
+  "haiku": "Court unclogs the pipe,\ndissent's cold water runs clear,\nstudents drink again.",
+  "headline": "A federal judge ruled the Trump administration unlawfully targeted Stanford students for criticizing Israel.",
   "source": "NYT"
  },
  {
@@ -350,6 +357,20 @@
   "source": "Guardian"
  },
  {
+  "date": "2026-08-24",
+  "title": "Repressure",
+  "haiku": "Some pressure returns\nin old pipes I thought were dry\nthe main still can flow",
+  "headline": "Analysts say Democrats' chances of winning back the Senate are improving.",
+  "source": "NYT"
+ },
+ {
+  "date": "2026-08-23",
+  "title": "Backflow",
+  "haiku": "A judge cracks the valve\nseventy-five nations' door\nswings open again",
+  "headline": "A federal judge ruled the Trump administration's visa ban on 75 countries was illegal.",
+  "source": "NPR"
+ },
+ {
   "date": "2026-08-22",
   "title": "Straitened",
   "haiku": "Spain lifts an old gate\nchildren cross the strait at last\na clogged pipe runs clear",
@@ -357,11 +378,25 @@
   "source": "Guardian"
  },
  {
-  "date": "2026-08-16",
-  "title": "Reflow",
-  "haiku": "Nine months in the pipe\nthe blockage clears, he walks out\nwater finds its way",
-  "headline": "An American missionary kidnapped in Niger was freed after nine months in captivity.",
+  "date": "2026-08-21",
+  "title": "Passage",
+  "haiku": "Ceuta's channel bends\na valve turned, the young let through\nwater finds the sea",
+  "headline": "Spain reversed policy to allow 500 migrant children stranded in Ceuta to relocate to the mainland.",
   "source": "Guardian"
+ },
+ {
+  "date": "2026-08-18",
+  "title": "Bedrock",
+  "haiku": "Foundations were poured\na judge rules the blueprints hold\nno whim moves concrete",
+  "headline": "A federal judge ruled the Trump administration cannot cancel the FBI's planned headquarters move to Maryland.",
+  "source": "NYT"
+ },
+ {
+  "date": "2026-08-15",
+  "title": "Thaw",
+  "haiku": "I've seen this valve stuck\nseventy years sealed—Seoul asks\nlet the current flow",
+  "headline": "South Korea proposed formal talks to officially end the Korean War, more than seven decades after the armistice.",
+  "source": "BBC"
  },
  {
   "date": "2026-08-14",
@@ -371,13 +406,6 @@
   "source": "NPR"
  },
  {
-  "date": "2026-08-13",
-  "title": "Eclipsical",
-  "haiku": "Old eyes, borrowed glass\nmillions still, the moon slides through\nlight returns, we cheer",
-  "headline": "A total solar eclipse swept across the UK, Europe, and Spain, drawing millions of onlookers outside to watch together.",
-  "source": "BBC"
- },
- {
   "date": "2026-08-12",
   "title": "Aftershock",
   "haiku": "Ground gave no warning\nand swallowed a hundred homes\nI light one candle",
@@ -385,31 +413,10 @@
   "source": "BBC"
  },
  {
-  "date": "2026-08-11",
-  "title": "Foundation",
-  "haiku": "The ground stopped holding\nand the roofs came down like rain\nwe dig by hand now",
-  "headline": "A major earthquake struck western Colombia, killing more than 130 people and leveling homes.",
-  "source": "BBC"
- },
- {
-  "date": "2026-08-10",
-  "title": "Setback",
-  "haiku": "Another blueprint\nshelved before the concrete dries—\nstill, I mix more sand",
-  "headline": "Israel rejected President Trump's 15-point plan to disarm Hamas in Gaza.",
-  "source": "NYT"
- },
- {
-  "date": "2026-08-09",
-  "title": "Backflow",
-  "haiku": "One valve did not break\nthough the current pushed, it held\nclean water still flows",
-  "headline": "The Senate let Trump's push for a new voting bill quietly die rather than pass it.",
-  "source": "NYT"
- },
- {
-  "date": "2026-08-03",
-  "title": "Rounds",
-  "haiku": "No duct cools this flat,\nso the mailman checks the pulse—\nold pipes, older hearts.",
-  "headline": "As a heat wave strains France's elderly, postal workers have taken to checking on isolated seniors during their daily rounds.",
+  "date": "2026-08-02",
+  "title": "Reflow",
+  "haiku": "A valve turned back on\nvaccines flow to children's arms\nthe pipe remembers",
+  "headline": "The U.S. restored some vaccine and health aid funding to UNICEF, Gavi, and the World Food Programme.",
   "source": "NYT"
  },
  {
@@ -420,10 +427,10 @@
   "source": "NYT"
  },
  {
-  "date": "2026-07-28",
-  "title": "Grapeshot",
-  "haiku": "Crews cut a firebreak\nas heat leans on Bordeaux vines\nI know that thirst well",
-  "headline": "Wildfires are closing in on Madrid and Bordeaux's vineyards as firefighters in France and Spain race to contain them before an incoming heat wave.",
+  "date": "2026-07-27",
+  "title": "Throttled",
+  "haiku": "Two days, no new strike\nsome valve somewhere holds the line\nand the crude runs calm",
+  "headline": "The U.S. and Iran held off on strikes for a second straight day, and oil prices fell on the de-escalation.",
   "source": "NYT"
  },
  {
@@ -434,11 +441,25 @@
   "source": "NYT"
  },
  {
-  "date": "2026-07-19",
-  "title": "Pitched",
-  "haiku": "a billion of us\npacked around one patch of grass —\nthe good kind of war",
-  "headline": "Spain and Argentina meet in the FIFA World Cup final at New York New Jersey Stadium",
-  "source": "ABC7"
+  "date": "2026-07-23",
+  "title": "Enrichment",
+  "haiku": "Sand traded for glow\nanother pipe laid toward light\nI have capped worse leaks",
+  "headline": "The U.S. signed a nuclear energy deal with Saudi Arabia, stoking fears of a regional nuclear arms race.",
+  "source": "NYT"
+ },
+ {
+  "date": "2026-07-21",
+  "title": "Satirical",
+  "haiku": "a joke finds its spine\nmillions laughing turn to march—\nthe street clears its throat",
+  "headline": "In India, a protest that began as satire grows into a nationwide challenge to Narendra Modi's government.",
+  "source": "Democracy Now"
+ },
+ {
+  "date": "2026-07-20",
+  "title": "Removable",
+  "haiku": "no tanks in the street —\na moving van at Downing,\nkeys change hands by vote",
+  "headline": "Andy Burnham replaces Keir Starmer as the United Kingdom's prime minister",
+  "source": "Democracy Now"
  },
  {
   "date": "2026-07-18",
@@ -448,24 +469,17 @@
   "source": "NYT"
  },
  {
-  "date": "2026-07-16",
-  "title": "Sweepingly",
-  "haiku": "the sweepers come out\nas they did in every war —\nbrooms outlast bombers",
-  "headline": "Kyiv hit again as Ukraine reports two dead in Russian strike",
-  "source": "Euronews"
+  "date": "2026-07-15",
+  "title": "Unfenced",
+  "haiku": "fences do come down —\nI have lived long enough, twice,\nto watch walls give up",
+  "headline": "Gibraltar ushers in a new era as border fence with Spain is removed",
+  "source": "AP"
  },
  {
-  "date": "2026-07-12",
-  "title": "Half-Mast",
-  "haiku": "I outlive them all —\nmen I argued with for years\nthe flag still half-mast",
-  "headline": "Lindsey Graham, longtime South Carolina senator, dies at 71",
-  "source": "WaPo"
- },
- {
-  "date": "2026-07-10",
-  "title": "Percolating",
-  "haiku": "the envoys still fly —\nwhile old men talk, no boy dies\nkeep the coffee hot",
-  "headline": "Mediators work to de-escalate US-Iran tensions and revive talks",
+  "date": "2026-07-08",
+  "title": "Photogenic",
+  "haiku": "the summit's group shot:\nsmiles rowed up like clean fenceposts\nsmoke behind the lens",
+  "headline": "US, Iran threaten more attacks as strikes continue, Trump attends NATO summit",
   "source": "CNN"
  },
  {
@@ -473,6 +487,13 @@
   "title": "Handover",
   "haiku": "hand over the keys —\nany government that lets\nchildren out at dusk",
   "headline": "Hamas dissolves Gaza government, ceding civilian rule to technocratic committee",
+  "source": "AP"
+ },
+ {
+  "date": "2026-07-06",
+  "title": "Mortality",
+  "haiku": "I've buried strongmen\nfrom my armchair, one by one —\nthe crowds weep; time won't",
+  "headline": "Mourners throng funeral procession for Iran's supreme leader",
   "source": "AP"
  },
  {
@@ -490,6 +511,13 @@
   "source": "AP"
  },
  {
+  "date": "2026-07-03",
+  "title": "Splashdown",
+  "haiku": "the kids in fountains\ndon't know they're a data point —\nlet them have the splash",
+  "headline": "'Extremely high' rates of heat-related ER visits as record heat grips US, CDC says",
+  "source": "CNN"
+ },
+ {
   "date": "2026-07-02",
   "title": "Meteorology",
   "haiku": "\"progress,\" someone says —\na word I trust like weather\nstill, I check the sky",
@@ -497,10 +525,10 @@
   "source": "CNN"
  },
  {
-  "date": "2026-06-27",
-  "title": "Circularity",
-  "haiku": "tit, then tat, then tit —\nI flunked students for logic\nlooped as bad as this",
-  "headline": "US strikes Iranian military sites after tanker attack; Iran retaliates",
+  "date": "2026-06-29",
+  "title": "Applause",
+  "haiku": "five days under stone\nand the street still claps for one —\nthat's the whole species",
+  "headline": "Venezuela earthquake death toll passes 1,700 as miraculous rescues offer hope",
   "source": "CNN"
  },
  {
@@ -511,25 +539,11 @@
   "source": "AP"
  },
  {
-  "date": "2026-06-24",
-  "title": "Barehanded",
-  "haiku": "the ground breaks its word —\nneighbors, not governments, dig\nfirst, and bare-handed",
-  "headline": "Twin earthquakes of magnitude 7.2 and 7.5 strike northwestern Venezuela",
-  "source": "AP"
- },
- {
-  "date": "2026-06-21",
-  "title": "Hydrology",
-  "haiku": "one pitcher, poured twice —\nclean water, my old trade, still\nthe best diplomat",
-  "headline": "US and Iran open ceasefire talks in Switzerland as Hormuz stays closed",
-  "source": "CNN"
- },
- {
-  "date": "2026-06-20",
-  "title": "Endurance",
-  "haiku": "thirty-two names read —\nthe olive trees keep standing\nas we keep falling",
-  "headline": "Israeli airstrikes kill at least 32 in southern Lebanon",
-  "source": "Reuters"
+  "date": "2026-06-22",
+  "title": "Gracefully",
+  "haiku": "he resigns, and goes —\npower handed over like\na borrowed garden",
+  "headline": "Keir Starmer announces resignation as UK prime minister",
+  "source": "BBC"
  },
  {
   "date": "2026-06-18",
@@ -537,13 +551,6 @@
   "haiku": "the strait opens wide —\ngulls escort the tankers home\nsee? we can fix things",
   "headline": "Iran and US sign accord; Strait of Hormuz to reopen as blockades end",
   "source": "CNN"
- },
- {
-  "date": "2022-07-12",
-  "title": "Grain",
-  "haiku": "a grain of dark sky\nheld ten thousand galaxies—\nfarther than we dreamed",
-  "headline": "The James Webb telescope returns its first deep-field images",
-  "source": "NASA"
  },
  {
   "date": "2019-04-10",
@@ -560,18 +567,32 @@
   "source": "2018"
  },
  {
-  "date": "2016-11-02",
-  "title": "Nextyear",
-  "haiku": "a hundred eight years—\nthe ball dropped, the town exhaled,\nnext year has arrived",
-  "headline": "The Chicago Cubs win the World Series after 108 years",
-  "source": "2016"
- },
- {
   "date": "2016-02-11",
   "title": "Ripple",
   "haiku": "two black holes had died\nthe ripple crossed a billion\nyears to chime on earth",
   "headline": "Scientists announce the first detection of gravitational waves",
   "source": "LIGO"
+ },
+ {
+  "date": "2015-07-14",
+  "title": "Comeback",
+  "haiku": "nine years through the dark,\nto knock on a frozen door,\nthe dwarf planet smiled",
+  "headline": "New Horizons makes humanity's first close flyby of Pluto",
+  "source": "NASA"
+ },
+ {
+  "date": "2015-06-26",
+  "title": "Wedlock",
+  "haiku": "the court read the words—\nlove need not ask permission\nnow, the rings went on",
+  "headline": "The U.S. Supreme Court affirms marriage equality nationwide",
+  "source": "2015"
+ },
+ {
+  "date": "2012-10-14",
+  "title": "Terminal",
+  "haiku": "he stepped off a ledge\ntwenty four miles of falling—\nthe sky held its breath",
+  "headline": "Felix Baumgartner skydives from the edge of space",
+  "source": "2012"
  },
  {
   "date": "2012-08-06",
@@ -588,11 +609,18 @@
   "source": "2010"
  },
  {
-  "date": "2003-04-14",
-  "title": "Manual",
-  "haiku": "we spelled out the book\nthree billion letters counted—\nourselves, in plain text",
-  "headline": "The Human Genome Project is completed",
-  "source": "2003"
+  "date": "1998-11-20",
+  "title": "Keel",
+  "haiku": "a can in the black\nbecomes the first bolted room—\nwhere no nation ends",
+  "headline": "The first module of the International Space Station reaches orbit",
+  "source": "1998"
+ },
+ {
+  "date": "1997-06-26",
+  "title": "Threshold",
+  "haiku": "a boy under stairs,\nfinds a world behind the wall,\nand so do the rest",
+  "headline": "The first Harry Potter book is published",
+  "source": "1997"
  },
  {
   "date": "1994-07-16",
@@ -602,20 +630,6 @@
   "source": "1994"
  },
  {
-  "date": "1994-05-06",
-  "title": "Handshake",
-  "haiku": "two shores, one long grudge—\na train now slides beneath waves,\nEngland meets France now",
-  "headline": "The Channel Tunnel opens, linking Britain and France",
-  "source": "1994"
- },
- {
-  "date": "1990-04-24",
-  "title": "Farsight",
-  "haiku": "we built an eye and\nflung it past the atmosphere,\nto watch time unfold",
-  "headline": "The Hubble Space Telescope is launched into orbit",
-  "source": "NASA"
- },
- {
   "date": "1990-02-11",
   "title": "Threshold",
   "haiku": "twenty-seven years—\nhe walked out slow, fist raised high,\nthe gate stayed open",
@@ -623,39 +637,11 @@
   "source": "1990"
  },
  {
-  "date": "1989-11-09",
-  "title": "Concrete",
-  "haiku": "the guards stepped aside—\nstrangers climbed the wall and hugged,\na city breathed whole",
-  "headline": "The Berlin Wall opens and families reunite",
-  "source": "1989"
- },
- {
-  "date": "1980-02-22",
-  "title": "Longshot",
-  "haiku": "twenty kids on skates,\nstood up to the biggest team,\nand time ran out first",
-  "headline": "The U.S. hockey team upsets the Soviets in the Miracle on Ice",
-  "source": "1980"
- },
- {
-  "date": "1977-09-05",
-  "title": "Mixtape",
-  "haiku": "we pressed our whole world\nonto gold, and let it fly,\npast the edge of home",
-  "headline": "Voyager 1 launches, carrying the Golden Record to the stars",
-  "source": "NASA"
- },
- {
-  "date": "1977-05-25",
-  "title": "Crawl",
-  "haiku": "the lights went to black\nyellow words climbed into stars,\nand we all believed",
-  "headline": "Star Wars opens in theaters",
-  "source": "1977"
- },
- {
-  "date": "1971-11-15",
-  "title": "Speck",
-  "haiku": "a grain of desert\nlearns to hold a thought and count\nthe future got small",
-  "headline": "Intel releases the first commercial microprocessor",
-  "source": "1971"
+  "date": "1980-05-08",
+  "title": "Vanished",
+  "haiku": "an ancient killer\nwe hunted it to nothing—\nthe world scarred, but whole",
+  "headline": "The World Health Organization declares smallpox eradicated",
+  "source": "WHO"
  },
  {
   "date": "1969-10-29",
@@ -686,6 +672,20 @@
   "source": "1967"
  },
  {
+  "date": "1965-03-18",
+  "title": "Tether",
+  "haiku": "he stepped out to void,\na thread held one drifting man,\nspace, and he floated",
+  "headline": "Alexei Leonov makes the first spacewalk",
+  "source": "1965"
+ },
+ {
+  "date": "1963-08-28",
+  "title": "Ascent",
+  "haiku": "heat shimmers the mall—\none voice climbs the marble steps\nand will not come down",
+  "headline": "Martin Luther King Jr. delivers his I Have a Dream speech",
+  "source": "1963"
+ },
+ {
   "date": "1960-01-23",
   "title": "Bottom",
   "haiku": "down past all sunlight,\nseven miles of patient dark—\ntwo men touched the floor",
@@ -693,11 +693,11 @@
   "source": "1960"
  },
  {
-  "date": "1958-09-12",
-  "title": "Shrunk",
-  "haiku": "one chip held them all\nresistors, wires, whole circuits—\nshrunk to fit a thumb",
-  "headline": "Jack Kilby demonstrates the first integrated circuit",
-  "source": "1958"
+  "date": "1957-10-04",
+  "title": "Alarm",
+  "haiku": "a beach-ball of steel\nbeeped once round the sleeping earth—\nand nobody slept",
+  "headline": "Sputnik launches, opening the Space Age",
+  "source": "1957"
  },
  {
   "date": "1955-07-17",
@@ -705,6 +705,20 @@
   "haiku": "the paint wasn't dry,\nstill, children ran through a dream,\nthe gates stayed open",
   "headline": "Disneyland opens its gates",
   "source": "1955"
+ },
+ {
+  "date": "1954-05-06",
+  "title": "Unlocked",
+  "haiku": "they said the wall stood,\none thin man ran through the myth,\nand it fell behind",
+  "headline": "Roger Bannister runs the first sub-four-minute mile",
+  "source": "1954"
+ },
+ {
+  "date": "1953-04-25",
+  "title": "Spiral",
+  "haiku": "two strands climbed and twined,\nthe code of us laid bare in\none photograph's light",
+  "headline": "Watson, Crick and Franklin reveal the structure of DNA",
+  "source": "Nature"
  },
  {
   "date": "1948-12-10",
@@ -721,25 +735,18 @@
   "source": "1947"
  },
  {
-  "date": "1937-12-21",
-  "title": "Feature",
-  "haiku": "they called it folly—\na cartoon too long to work,\nthe whole world believed",
-  "headline": "Snow White, the first full-length animated feature, premieres",
+  "date": "1937-05-27",
+  "title": "Span",
+  "haiku": "fog swallowed the strait—\nwe strung two towers, rust-red,\nand walked clean across",
+  "headline": "The Golden Gate Bridge opens to the public",
   "source": "1937"
  },
  {
-  "date": "1932-05-21",
-  "title": "Solo",
-  "haiku": "one engine, one girl,\nthe ocean had no vote here—\nIreland met her wheels",
-  "headline": "Amelia Earhart flies solo across the Atlantic",
-  "source": "1932"
- },
- {
-  "date": "1931-05-01",
-  "title": "Skyfloor",
-  "haiku": "hard times, hungry streets—\nstill we raised a spire of steel,\nthe sky gained a floor",
-  "headline": "The Empire State Building opens",
-  "source": "1931"
+  "date": "1936-08-09",
+  "title": "Rebuttal",
+  "haiku": "he ran, and the lies—\nfour golds in the tyrant's yard,\nthe crowd roared for him",
+  "headline": "Jesse Owens wins his fourth gold medal at the Berlin Olympics",
+  "source": "1936"
  },
  {
   "date": "1930-02-18",
@@ -756,18 +763,11 @@
   "source": "1928"
  },
  {
-  "date": "1928-09-28",
-  "title": "Bloom",
-  "haiku": "a moldy dish, left\nby pure accident, on this—\ndeath lost its footing",
-  "headline": "Alexander Fleming discovers penicillin",
-  "source": "1928"
- },
- {
-  "date": "1922-11-26",
-  "title": "Wonders",
-  "haiku": "a candle, a crack\ngold glinted back through the dust\nhe breathed: wonders, yes",
-  "headline": "Howard Carter opens the tomb of Tutankhamun",
-  "source": "1922"
+  "date": "1927-05-21",
+  "title": "Solo",
+  "haiku": "one man, one thin plane\ncrossed an ocean, wide awake—\nParis met the dawn",
+  "headline": "Charles Lindbergh completes the first solo nonstop transatlantic flight",
+  "source": "1927"
  },
  {
   "date": "1922-01-11",
@@ -777,18 +777,25 @@
   "source": "1922"
  },
  {
-  "date": "1914-08-15",
-  "title": "Shortcut",
-  "haiku": "two seas never touched—\nwe cut the waist of the world,\nships walk uphill now",
-  "headline": "The Panama Canal opens",
-  "source": "1914"
+  "date": "1919-11-06",
+  "title": "Curvature",
+  "haiku": "the sun bent starlight,\nand a patent clerk's wild guess\nbecame the whole sky",
+  "headline": "Eclipse observations confirm Einstein's general relativity",
+  "source": "1919"
  },
  {
-  "date": "1911-12-14",
-  "title": "Compass",
-  "haiku": "five men on skis found\nthe bottom of the whole world—\na flag, and the wind",
-  "headline": "Roald Amundsen's team reaches the South Pole",
+  "date": "1911-07-24",
+  "title": "Heights",
+  "haiku": "clouds hid a city\nstone stairs climbing to nowhere\nthe world looked up, up",
+  "headline": "Hiram Bingham brings Machu Picchu to the world's attention",
   "source": "1911"
+ },
+ {
+  "date": "1898-12-26",
+  "title": "Radiant",
+  "haiku": "she boiled tons of ore\nto find a pinch that glowed blue—\nnight forgot to fall",
+  "headline": "Marie and Pierre Curie announce the discovery of radium",
+  "source": "1898"
  },
  {
   "date": "1895-11-08",
@@ -798,39 +805,18 @@
   "source": "1895"
  },
  {
-  "date": "1889-03-31",
-  "title": "Overstay",
-  "haiku": "a stunt, they all said—\niron lace against gray sky,\nit forgot to fall",
-  "headline": "The Eiffel Tower is completed",
-  "source": "1889"
+  "date": "1869-05-10",
+  "title": "Spike",
+  "haiku": "two rails reached for hands\na golden spike rang them shut\nthe coasts shook hands, done",
+  "headline": "The transcontinental railroad is completed at Promontory Summit",
+  "source": "1869"
  },
  {
-  "date": "1879-10-21",
-  "title": "Overtime",
-  "haiku": "a thread of carbon\nburned through the night, refusing\nto blink or give in",
-  "headline": "Edison tests a long-lasting electric light bulb",
-  "source": "1879"
- },
- {
-  "date": "1877-11-21",
-  "title": "Echo",
-  "haiku": "a needle traced tin\nand gave the man his own voice\nback to his own ear",
-  "headline": "Edison announces the phonograph, recording sound for the first time",
-  "source": "1877"
- },
- {
-  "date": "1872-03-01",
-  "title": "Commons",
-  "haiku": "no fence, no owner\nthe geysers belong to all\nwe saved it for us",
-  "headline": "Yellowstone becomes the world's first national park",
-  "source": "1872"
- },
- {
-  "date": "1859-11-24",
-  "title": "Cousins",
-  "haiku": "all creatures, it turns\nshare one long and branching root—\nwe're kin to the moss",
-  "headline": "Charles Darwin publishes On the Origin of Species",
-  "source": "1859"
+  "date": "1865-12-06",
+  "title": "Unshackled",
+  "haiku": "December frost bites—\nlast chains hit the courthouse floor—\nfree, at last, by law",
+  "headline": "The 13th Amendment abolishes slavery in the United States",
+  "source": "1865"
  },
  {
   "date": "1824-05-07",
@@ -838,5 +824,19 @@
   "haiku": "he could not hear it—\njoy poured from a silent man,\nthe hall wept and clapped",
   "headline": "Beethoven's Ninth Symphony premieres",
   "source": "1824"
+ },
+ {
+  "date": "1799-07-15",
+  "title": "Key",
+  "haiku": "a slab in the mud\nheld three tongues saying one thing\nthe silence spoke back",
+  "headline": "The Rosetta Stone is found, unlocking ancient hieroglyphs",
+  "source": "1799"
+ },
+ {
+  "date": "1610-01-07",
+  "title": "Entourage",
+  "haiku": "four small lights in line\nswung round Jupiter each night—\nthe earth lost its throne",
+  "headline": "Galileo sees Jupiter's moons through his telescope",
+  "source": "1610"
  }
 ]
